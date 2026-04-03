@@ -39,16 +39,16 @@ def run_chat(prompt):
 
 
 # load databasedataset===================================
-sym_des = pd.read_csv("Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/datasets/symtoms_df.csv")
-precautions = pd.read_csv("Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/datasets/precautions_df.csv")
-workout = pd.read_csv("Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/datasets/workout_df.csv")
-description = pd.read_csv("Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/datasets/description.csv")
-medications = pd.read_csv('Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/datasets/medications.csv')
-diets = pd.read_csv("Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/datasets/diets.csv")
+sym_des = pd.read_csv("Model/datasets/symtoms_df.csv")
+precautions = pd.read_csv("Model/datasets/precautions_df.csv")
+workout = pd.read_csv("Model/datasets/workout_df.csv")
+description = pd.read_csv("Model/datasets/description.csv")
+medications = pd.read_csv('Model/datasets/medications.csv')
+diets = pd.read_csv("Model/datasets/diets.csv")
 
 
 # load model===========================================
-svc = pickle.load(open('Medicine-Recommendation-System-Personalized-Medical-Recommendation-System-with-Machine-Learning/models/svc.pkl','rb'))
+svc = pickle.load(open('Model/models/svc.pkl','rb'))
 
 
 #============================================================

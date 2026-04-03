@@ -163,7 +163,7 @@ Medecro-AI-Smart-Healthcare-Disease-Prediction/
 ├── 📦 vercel.json                     # Vercel deployment configuration
 ├── 🔑 credentials.json               # API credentials
 │
-├── 🤖 Medicine-Recommendation-System/
+├── 🤖 Model/
 │   ├── 📓 Medicine Recommendation System.ipynb   # Model training notebook
 │   ├── 🧠 models/
 │   │   └── svc.pkl                    # Trained SVM classifier (389KB)
