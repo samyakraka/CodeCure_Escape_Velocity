@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.8+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/Flask-2.x-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/Gemini_AI-1.5_Flash-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Gemini-LLM-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini"/>
   <img src="https://img.shields.io/badge/SVM_Classifier-scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
   <img src="https://img.shields.io/badge/Deployment-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
   <img src="https://img.shields.io/badge/CODECURE-AI_Hackathon-FF6B6B?style=for-the-badge" alt="CODECURE"/>
@@ -36,7 +36,7 @@ Healthcare systems worldwide face critical challenges: **delayed disease diagnos
 **Medecro AI** addresses these challenges by building an intelligent, full-stack healthcare platform that:
 
 - 🔬 **Predicts diseases** from patient symptoms using a trained **Support Vector Machine (SVM) classifier** across **41 disease categories** and **132 symptoms**
-- 🤖 **Leverages Google Gemini 1.5 Flash** as a generative AI backbone for conversational medical guidance
+- 🤖 **Leverages Google Gemini 2.5 Flash** as a generative AI backbone for conversational medical guidance
 - 💊 **Recommends** personalized medications, diets, workouts, and precautions for predicted conditions
 - 🩺 **Connects patients with specialist doctors** through an intelligent appointment booking pipeline
 - 📊 **Provides biologically meaningful insights** by mapping symptoms to diseases with interpretable ML outputs
