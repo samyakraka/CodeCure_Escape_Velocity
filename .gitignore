@@ -1,0 +1,14 @@
+# Database JSON files
+users.json
+users_data.json
+user_credentials.json
+doctors.json
+credentials.json
+
+# Pickle models
+*.pkl
+
+# Python artifacts
+*.pyc
+__pycache__/
+venv/
